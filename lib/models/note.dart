@@ -13,15 +13,7 @@ class Note {
     required this.createdAt,
   });
 
-  Map<String, dynamic> toMap() {
-    return {
-      'id': id,
-      'title': title,
-      'description': description,
-      'subject': subject,
-      'created_at': createdAt.toIso8601String(),
-    };
-  }
+
 
   factory Note.fromMap(Map<String, dynamic> map) {
     return Note(
